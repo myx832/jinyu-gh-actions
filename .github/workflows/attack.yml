@@ -7,9 +7,6 @@ on:
   schedule:
     - cron: '0 */6 * * *'
 
-concurrency:
-  group: jinyu-actions
-  cancel-in-progress: false
 
 jobs:
   run:
